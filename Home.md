@@ -2,11 +2,13 @@
 
 This wiki is your guide to understanding and using WordSmith. Here you'll find documentation, guides, and information about the project.
 
-## Wiki Pages:
+## Basics:
 
 *   [[[API Key Setup, AI Providers, Models]]]
 
 *   [[[WordSmith Usage ‐ Commands, Context Control & Custom Prompts]]]
+
+## Advanced Usage:
 
 *   [[[Crafting Your AI Writing Companion: A Gallery of Custom Prompts and Use Cases]]]
 
