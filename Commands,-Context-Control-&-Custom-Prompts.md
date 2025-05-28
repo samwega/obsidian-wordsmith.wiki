@@ -1,4 +1,4 @@
-## Usage
+## WordSmith Usage
 
 WordSmith is designed for a keyboard-centric workflow. Configure your
 preferred hotkeys in Obsidian's settings for the commands below. In the screenshot you can see a workable suggested setup, but feel free to make it your own:
