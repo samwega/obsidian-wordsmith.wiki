@@ -4,11 +4,11 @@ This wiki is your guide to understanding and using WordSmith. Here you'll find d
 
 ## Wiki Pages:
 
+*   [[[WordSmith Usage ‐ Commands, Context Control & Custom Prompts]]]
+
 *   [[[Crafting Your AI Writing Companion: A Gallery of Custom Prompts and Use Cases]]]
 
 *   [[[Personalized Memory: Equipping WordSmith with Persistent Knowledge]]]
-
-*   [[[WordSmith Usage ‐ Commands, Context Control & Custom Prompts]]]
 
 ## Coming Soon:
 
