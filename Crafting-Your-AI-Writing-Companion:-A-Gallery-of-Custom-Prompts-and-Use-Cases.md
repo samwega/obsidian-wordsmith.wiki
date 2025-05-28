@@ -54,7 +54,7 @@ Here's a prompt designed to help you cut through the noise and make your writing
 ```
 [AI ROLE]: Professional editor.  
 [TASK]: Analyze the following text and remove filler words, clichés, weak qualifiers, redundant expressions. If additional context is provided, it should inform the response.
-Output only the revised text and nothing else. The word is:
+Output only the revised text and nothing else. The text is:
 ```
 
 ### The Emojifier: Adding Visual Flair
