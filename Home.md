@@ -4,9 +4,9 @@ This wiki is your guide to understanding and using WordSmith. Here you'll find d
 
 ## Wiki Pages:
 
-*   [[[WordSmith Usage ‐ Commands, Context Control & Custom Prompts]]]
-
 *   [[[API Key Setup, AI Providers, Models]]]
+
+*   [[[WordSmith Usage ‐ Commands, Context Control & Custom Prompts]]]
 
 *   [[[Crafting Your AI Writing Companion: A Gallery of Custom Prompts and Use Cases]]]
 
