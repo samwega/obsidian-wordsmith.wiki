@@ -1,5 +1,3 @@
-# Crafting Your AI Writing Companion: A Gallery of Custom Prompts and Use Cases
-
 Welcome to the WordSmith Custom Prompts & Use Cases Gallery! This space is dedicated to exploring the boundless possibilities of tailoring WordSmith to your unique writing needs through custom prompts and innovative workflows. Think of it as a playground for expanding WordSmith's capabilities beyond its default settings.
 
 ## Custom Prompt Template
