@@ -47,6 +47,16 @@ As you can see, WordSmith's extensibility through custom prompts allows it to be
 
 ![WordSmith Custom Prompts editor](https://github.com/user-attachments/assets/84d237d7-7e89-4300-b331-bb538c4e8b6f)
 
+### Clichés & Filler: Sharpening Your Prose
+
+Here's a prompt designed to help you cut through the noise and make your writing more concise:
+
+```
+[AI ROLE]: Professional editor.  
+[TASK]: Analyze the following text and remove filler words, clichés, weak qualifiers, redundant expressions. If additional context is provided, it should inform the response.
+Output only the revised text and nothing else. The word is:
+```
+
 ### The Emojifier: Adding Visual Flair
 
 ```
