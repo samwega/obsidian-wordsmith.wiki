@@ -1,4 +1,4 @@
-### The Personalized Memory: Equipping WordSmith with Persistent Knowledge
+### Personalized Memory: Equipping WordSmith with Persistent Knowledge
 
 **Persona Definitions:** If you often ask the AI to adopt a specific role (e.g., “Act as a skeptical reviewer,” “Explain this as if to a 5-year-old”), define the core attributes of that persona in a dedicated note.
 
