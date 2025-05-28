@@ -47,6 +47,8 @@ This flexible approach works wonderfully for other prompts like `Translate to: [
 
 As you can see, WordSmith's extensibility through custom prompts allows it to become more than just a writing tool; it empowers you to create new tools tailored to your specific workflows.
 
+![WordSmith Custom Prompts editor](https://github.com/user-attachments/assets/84d237d7-7e89-4300-b331-bb538c4e8b6f)
+
 ### The Emojifier: Adding Visual Flair
 
 ```
