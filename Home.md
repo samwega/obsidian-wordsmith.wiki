@@ -14,6 +14,8 @@ This wiki is your guide to understanding and using WordSmith. Here you'll find d
 
 *   [[[Personalized Memory: Equipping WordSmith with Persistent Knowledge]]]
 
+*   [[[The Built‐In (Default) Prompts]]]
+
 ## Other:
 
 *   [[[Legacy Text Transformer]]]
