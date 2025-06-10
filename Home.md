@@ -22,4 +22,5 @@ This wiki is your guide to understanding and using WordSmith. Here you'll find d
 
 *   [[[Legacy Text Transformer]]]
 
+
 We aim to keep this wiki clear and easy to navigate as the project grows.
