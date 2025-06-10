@@ -74,7 +74,9 @@ discrepancies.) A very incomplete list:
 
 Choose the model that best fits your task and budget in the plugin settings.
 
-Why [OpenRouter](https://openrouter.ai)? Read more on their page. Here's a few reasons I decided to add their API rather than keep adding providers one by one:
+### Why [OpenRouter](https://openrouter.ai)?
+
+Read more on their page. Here's a few reasons I decided to add their API rather than keep adding providers one by one:
 
 - One unified interface for all models, 60 providers and over 400 models, including all of the main ones
 - In many cases they offer higher availability and higher speeds than the original providers
