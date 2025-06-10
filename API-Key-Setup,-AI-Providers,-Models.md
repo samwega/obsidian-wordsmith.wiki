@@ -16,11 +16,17 @@ You'll need at least one API key to use WordSmith. To get your API key(s):
     * Click `Create API key in new project` or `Create API key` in an
         existing project. Copy the key.
 
-3. In Obsidian, go to `Settings → WordSmith` and paste your copied
-    API key(s) into the respective "OpenAI API Key" and/or "Gemini API Key"
+3. **OpenRouter:** (Optional)
+    * [Register an OpenRouter account](https://openrouter.ai).
+    * Go to the [API Keys Page](https://openrouter.ai/settings/keys)
+    * Click `Create API key`. Copy the key.
+
+4. In Obsidian, go to `Settings → WordSmith` and paste your copied
+    API key(s) into the respective "OpenAI API Key", "Gemini API Key" and/or "OpenRouter Key"
     fields.
 
-![WordSmith Settings API Keys](https://github.com/user-attachments/assets/71ff00d3-bfc5-4b97-87a0-f0ebfa5e221d)
+![WordSmith Settings API Keys](https://github.com/user-attachments/assets/efaabdd1-04b0-413f-a1a9-edca242581e3)
+
 
 > [!TIP]
 > It's wise to monitor your API usage to avoid unexpected costs. Links to
@@ -29,20 +35,20 @@ You'll need at least one API key to use WordSmith. To get your API key(s):
 
 ## AI Providers & Models
 
-WordSmith supports models from both OpenAI and Google, giving you a choice
+WordSmith supports models from both OpenAI, Google and OpenRouter, giving you a choice
 based on your preferences for performance and cost.
 
 > [!IMPORTANT]
-> This plugin requires an **OpenAI API key** and/or a **Gemini API key**. Usage
+> This plugin requires an "OpenAI API Key", "Gemini API Key" and/or "OpenRouter Key". Usage
 > will incur costs with the respective provider (OpenAI or Google) based on
 > the amount of text processed.
 
 **Model Options & Estimated Pricing:**
 
 (Prices are estimates per 1 million tokens, roughly equivalent to 750,000
-words. Please refer to official OpenAI and Google Gemini pricing pages for the
+words. Please refer to official OpenAI, Google Gemini and OpenRouter pricing pages for the
 most up-to-date information. The plugin developer is not responsible for
-discrepancies.)
+discrepancies.) A very incomplete list:
 
 * **OpenAI:** ([Track Usage](https://platform.openai.com/usage))
   * **GPT-4.1:** High intelligence, best for complex literary tasks.
@@ -64,6 +70,10 @@ discrepancies.)
     slower and more expensive.
 * **Speed:** Faster models offer quicker turnaround, ideal for iterative
     editing and proofreading.
-* The "dumber models" may not be able to correctly perform the more demanding prompts.
+* The "dumber models" may not be able to correctly perform the more demanding prompts, but may still be useful for both Ad-Hoc generation from user prompt or general proofreading.
 
 Choose the model that best fits your task and budget in the plugin settings.
+
+Updated models list below. Please don't take the cost estimates at face value, they are very rough.
+
+![image](https://github.com/user-attachments/assets/6726f21f-0465-450f-84b6-bbfe63d26ef6)
