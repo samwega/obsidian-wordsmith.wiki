@@ -74,6 +74,17 @@ discrepancies.) A very incomplete list:
 
 Choose the model that best fits your task and budget in the plugin settings.
 
+Why [OpenRouter](https://openrouter.ai)? Read more on their page. Here's a few reasons I decided to add their API rather than keep adding providers one by one:
+
+- One unified interface for all models, 60 providers and over 400 models, including all of the main ones
+- In many cases they offer higher availability and higher speeds than the original providers
+- They have custom and very sane data policies (your intellectual property is safe).
+- It's a lot simpler and maintainable for me not to juggle too many providers and increase the code complexity further
+
+I will continue supporting the Google AI Studio and OpenAI API models, but I won't be adding Anthropic  or other providers unless given a real reason to.
+
+If you already have an (e.g.) Anthropic API key, you can route it through OpenRouter, so you can use your Anthropic credits. Bear in mind that OpenRouter does markup the cost by 5% so you would still need some OpenRouter credits.
+
 Updated models list below. Please don't take the cost estimates at face value, they are very rough.
 
 ![image](https://github.com/user-attachments/assets/6726f21f-0465-450f-84b6-bbfe63d26ef6)
