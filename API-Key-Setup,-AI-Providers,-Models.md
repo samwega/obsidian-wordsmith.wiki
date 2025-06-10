@@ -74,20 +74,20 @@ discrepancies.) A very incomplete list:
 
 ### All supported models (as of version 2.0.1):
 
-**Open AI models**—GPT 4o, GPT 4.1, GPT 4.1 mini, GPT 4.1 nano, OpenAI 03 & GPT 4.5
-**Google models**—Gemini 2.5 Flash, Gemini 2.5 Pro, Gemini 2.0 Flash-Lite & Gemma 3 27B
-**Anthropic models**—Claude 3.5 Sonnet, Claude 3.7 Sonnet, Claude Sonnet 4 & Claude Opus 4
-**xAI**—Grok 3 beta
-**DeepSeek models**—v3 & R1
-**Qwen models**—3 235B A22B & Qwen 3 32B
-**Llama models**—3.1 405B Instruct, 3.3 70B Instruct, Nvidia 3.1 Nemotron Ultra 253B v1
-**Nous models**—Hermes 3 70B & Hermes 3 405B
-**TheDrummer's models**—Skyfall 36B V2, Valkyrie 49B v1 and Anubis Pro 105b v1
-**Cohere's**—Command A (111B)
-Magnum 72B
-Luminad v0.2 70B
-Mistral Large 2411 (123B)
-Goliath 120B
+* **Open AI models**—GPT 4o, GPT 4.1, GPT 4.1 mini, GPT 4.1 nano, OpenAI 03 & GPT 4.5
+* **Google models**—Gemini 2.5 Flash, Gemini 2.5 Pro, Gemini 2.0 Flash-Lite & Gemma 3 27B
+* **Anthropic models**—Claude 3.5 Sonnet, Claude 3.7 Sonnet, Claude Sonnet 4 & Claude Opus 4
+* **xAI**—Grok 3 beta
+* **DeepSeek models**—v3 & R1
+* **Qwen models**—3 235B A22B & Qwen 3 32B
+* **Llama models**—3.1 405B Instruct, 3.3 70B Instruct, Nvidia 3.1 Nemotron Ultra 253B v1
+* **Nous models**—Hermes 3 70B & Hermes 3 405B
+* **TheDrummer's models**—Skyfall 36B V2, Valkyrie 49B v1 and Anubis Pro 105b v1
+* **Cohere's**—Command A (111B)
+* Magnum 72B
+* Luminad v0.2 70B
+* Mistral Large 2411 (123B)
+* Goliath 120B
 
 Choose the model that best fits your task and budget in the plugin settings.
 
