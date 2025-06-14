@@ -1,7 +1,5 @@
 ### API Key Setup
 
-[DEPRECATED]
-
 You'll need at least one API key to use WordSmith. To get your API key(s):
 
 1. **OpenAI:** (Optional)
