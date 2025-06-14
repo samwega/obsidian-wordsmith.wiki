@@ -20,6 +20,8 @@ This wiki is your guide to understanding and using WordSmith. Here you'll find d
 
 ## Other:
 
+*   [[[Release History]]]
+
 *   [[[Legacy Text Transformer]]]
 
 
